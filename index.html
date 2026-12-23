@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student hostels & dorms in Bangladesh — DormNest</title><meta name="description" content="DormNest — verified student hostels and dorms across Bangladesh. Book your bed, meals and roommate in one place.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏠</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="index">
+<header class="site"><div class="nav">
+<a class="logo" href="index.html"><span class="mark">🏠</span>Dorm<em>Nest</em></a>
+<button class="icon-btn" id="burger" aria-label="Open menu">☰</button>
+<nav class="links"><a href="index.html" data-nav="index">Home</a><a href="hostels.html" data-nav="hostels">Hostels</a><a href="compare.html" data-nav="compare">Compare</a><a href="roommate.html" data-nav="roommate">Roommates</a><a href="visit.html" data-nav="visit">Book a visit</a><a href="plans.html" data-nav="plans">Membership</a></nav>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark theme">🌙</button>
+<div id="authArea"></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><span class="eyebrow">Verified student housing · Bangladesh</span>
+<h1>Find a nest near campus, <span style="color:var(--terra)">not just a bed.</span></h1>
+<p class="lead">DormNest lists inspected hostels and dorms in Dhaka, Chattogram, Rajshahi, Khulna, Sylhet and beyond — with honest monthly rent, home-style meals, study rooms and wardens your parents will approve of.</p>
+<form class="searchbar" id="heroSearch">
+<div><label for="hsQ">Search area or university</label><input id="hsQ" autocomplete="off"></div>
+<div><label for="hsCity">City</label><select id="hsCity"><option value="">All cities</option></select></div>
+<div><label for="hsGender">Hostel for</label><select id="hsGender"><option value="">Anyone</option><option>Boys</option><option>Girls</option><option>Boys &amp; Girls</option></select></div>
+<div style="align-self:end"><button class="btn" type="submit" style="width:100%">Search 🔍</button></div>
+</form>
+<p class="meta" style="margin-top:14px">🎉 New here? Use promo <b>NEST10</b> for 10% off your first month.</p></div>
+<div class="hero-card"><img class="hero-img" src="images/hero.jpg" alt="Bright bunk beds in a DormNest shared dorm room">
+<div class="hero-badge">⭐ 4.7 average rating<br><span>from 5,900+ resident reviews</span></div></div>
+</div></section>
+
+<section class="block"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">Loved by residents</span><h2>Featured hostels this semester</h2></div>
+<a class="btn ghost" href="hostels.html">See all 18 hostels →</a></div>
+<div class="grid" id="featuredGrid"></div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">Where are you headed?</span><h2>Browse by city</h2></div></div>
+<div class="grid cities" id="cityGrid"></div></div></section>
+
+<section class="block" style="background:var(--paper);border-block:1px solid var(--line)"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">Simple from the start</span><h2>How DormNest works</h2></div></div>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Search &amp; compare</h3><p>Filter by city, budget, room type and amenities. Every price shows rent, meals and deposit upfront — nothing hidden at the gate.</p></div>
+<div class="step"><div class="num">2</div><h3>Visit for free</h3><p>Book a visit slot, see the actual room, taste lunch and meet the warden. Parents are welcome on every visit.</p></div>
+<div class="step"><div class="num">3</div><h3>Book your bed</h3><p>Pay the first month and refundable deposit by bKash, Nagad or card. Your bed is reserved instantly with a booking reference.</p></div>
+<div class="step"><div class="num">4</div><h3>Move in &amp; belong</h3><p>Get matched with a compatible roommate, join the common-room adda and focus on your degree. We handle the house.</p></div>
+</div></div></section>
+
+<section class="block"><div class="wrap">
+<div class="stats">
+<div class="stat"><b data-count="18">0</b>Verified hostels</div>
+<div class="stat"><b data-count="8">0</b>Cities covered</div>
+<div class="stat"><b data-count="12400" data-suffix="+">0</b>Students housed</div>
+<div class="stat"><b data-count="97" data-suffix="%">0</b>Renew for a 2nd year</div>
+</div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="banner"><img src="images/dining.jpg" alt="Students sharing a meal together">
+<div class="over"><div><h2 style="color:#fff">Meals that taste like home</h2>
+<p style="max-width:56ch">Three fresh meals a day from each hostel's own kitchen — rice, dal, seasonal vegetables and Friday special, included in your plan.</p>
+<a class="btn" href="hostels.html">Find a hostel with meals</a></div></div></div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head" style="justify-content:center;text-align:center"><div><span class="eyebrow">Resident stories</span><h2>Students who found their nest</h2></div></div>
+<div class="review" id="homeReview"></div>
+<div style="text-align:center;margin-top:18px;display:flex;gap:10px;justify-content:center">
+<button class="btn small ghost" id="revPrev">← Previous</button><button class="btn small ghost" id="revNext">Next story →</button></div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap"><div class="two">
+<div class="card"><img src="images/study.jpg" alt="Students studying together" style="height:210px;object-fit:cover;width:100%">
+<div class="body"><h3>Match with the right roommate</h3><p class="meta">Night owl or early riser? Silent study or group adda? Our two-minute quiz matches you with students who live the way you do.</p>
+<div class="actions"><a class="btn small teal" href="roommate.html">Take the quiz</a></div></div></div>
+<div class="card"><img src="images/entry.jpg" alt="Secure key-card entry at a hostel" style="height:210px;object-fit:cover;width:100%">
+<div class="body"><h3>Safe, inspected, parent-approved</h3><p class="meta">Every DormNest hostel is visited by our team each semester — security, water, food and fire exits checked before it stays listed.</p>
+<div class="actions"><a class="btn small teal" href="about.html">How we verify</a></div></div></div>
+</div></div></section></main>
+<footer class="site"><div class="foot">
+<div><h4>🏠 DormNest</h4><p>Verified student hostels and dorms across Bangladesh — honest rent, home-style meals and wardens who care, so students can focus on the degree.</p>
+<p>📍 House 14, Road 5, Mirpur 10, Dhaka 1216<br>📞 <a href="tel:+8801700000000" style="display:inline">+880 1700-000000</a><br>✉️ <a href="mailto:hello@dormnest.com.bd" style="display:inline">hello@dormnest.com.bd</a></p></div>
+<div><h4>Find a nest</h4><a href="hostels.html">All hostels</a><a href="hostels.html?city=Dhaka">Dhaka</a><a href="hostels.html?city=Chattogram">Chattogram</a><a href="hostels.html?city=Rajshahi">Rajshahi</a><a href="hostels.html?city=Sylhet">Sylhet</a><a href="compare.html">Compare hostels</a></div>
+<div><h4>Student life</h4><a href="roommate.html">Roommate matching</a><a href="visit.html">Book a visit</a><a href="plans.html">Membership</a><a href="dashboard.html">My dashboard</a><a href="faq.html">FAQ</a></div>
+<div><h4>New beds, first</h4><p>One email every Monday with new hostels, open beds and student offers. No spam, ever.</p>
+<form class="nl" id="newsletterForm"><input type="email" name="email" aria-label="Email address" autocomplete="email"><button class="btn small" type="submit">Join</button></form>
+<p style="margin-top:16px"><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></p></div>
+</div><div class="foot-bottom">© 2026 DormNest Student Housing Ltd. · Made with care in Dhaka, Bangladesh · Rent, meals and deposit always shown upfront — no hidden charges.</div></footer>
+<script src="app.js"></script></body></html>

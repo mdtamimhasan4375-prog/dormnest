@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a hostel visit — DormNest</title><meta name="description" content="DormNest — verified student hostels and dorms across Bangladesh. Book your bed, meals and roommate in one place.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏠</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="visit">
+<header class="site"><div class="nav">
+<a class="logo" href="index.html"><span class="mark">🏠</span>Dorm<em>Nest</em></a>
+<button class="icon-btn" id="burger" aria-label="Open menu">☰</button>
+<nav class="links"><a href="index.html" data-nav="index">Home</a><a href="hostels.html" data-nav="hostels">Hostels</a><a href="compare.html" data-nav="compare">Compare</a><a href="roommate.html" data-nav="roommate">Roommates</a><a href="visit.html" data-nav="visit">Book a visit</a><a href="plans.html" data-nav="plans">Membership</a></nav>
+<button class="icon-btn" id="themeBtn" aria-label="Toggle dark theme">🌙</button>
+<div id="authArea"></div>
+</div></header>
+<main>
+<section class="block"><div class="wrap">
+<div class="hero-grid" style="align-items:start">
+<div><span class="eyebrow">Free · No obligation</span><h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">Visit before you decide</h1>
+<p class="lead">Walk the floors, see the actual room type, taste lunch and meet the warden. Bring a parent or friend — visits take about 30 minutes and the chai is on us.</p>
+<img src="images/lounge.jpg" alt="Warm hostel lounge for visiting students" style="width:100%;height:300px;object-fit:cover;border-radius:26px;box-shadow:var(--shadow)">
+<p class="meta" style="margin-top:14px">🕙 Visits run every day, 10 am – 6 pm. Video-call tours are available if you are still in your home town.</p></div>
+<form id="visitForm" class="card"><div class="body" style="gap:14px">
+<h3 style="margin:0">Schedule your visit</h3>
+<div><label for="vHostel">Hostel</label><select id="vHostel"></select></div>
+<div><label for="vDate">Visit date</label><input type="date" id="vDate" required></div>
+<div><label>Time slot</label><div class="slot-grid" id="slotGrid"></div></div>
+<div><label for="vMode">Visit type</label><select id="vMode"><option>In person</option><option>Video call tour</option></select></div>
+<div><label for="vName">Your full name</label><input id="vName" autocomplete="name"></div>
+<div><label for="vPhone">Mobile number</label><input id="vPhone" inputmode="tel" maxlength="11" autocomplete="tel"></div>
+<button class="btn" type="submit">Book my visit 🏠</button>
+<div id="visitDone"></div>
+</div></form></div>
+</div></section></main>
+<footer class="site"><div class="foot">
+<div><h4>🏠 DormNest</h4><p>Verified student hostels and dorms across Bangladesh — honest rent, home-style meals and wardens who care, so students can focus on the degree.</p>
+<p>📍 House 14, Road 5, Mirpur 10, Dhaka 1216<br>📞 <a href="tel:+8801700000000" style="display:inline">+880 1700-000000</a><br>✉️ <a href="mailto:hello@dormnest.com.bd" style="display:inline">hello@dormnest.com.bd</a></p></div>
+<div><h4>Find a nest</h4><a href="hostels.html">All hostels</a><a href="hostels.html?city=Dhaka">Dhaka</a><a href="hostels.html?city=Chattogram">Chattogram</a><a href="hostels.html?city=Rajshahi">Rajshahi</a><a href="hostels.html?city=Sylhet">Sylhet</a><a href="compare.html">Compare hostels</a></div>
+<div><h4>Student life</h4><a href="roommate.html">Roommate matching</a><a href="visit.html">Book a visit</a><a href="plans.html">Membership</a><a href="dashboard.html">My dashboard</a><a href="faq.html">FAQ</a></div>
+<div><h4>New beds, first</h4><p>One email every Monday with new hostels, open beds and student offers. No spam, ever.</p>
+<form class="nl" id="newsletterForm"><input type="email" name="email" aria-label="Email address" autocomplete="email"><button class="btn small" type="submit">Join</button></form>
+<p style="margin-top:16px"><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></p></div>
+</div><div class="foot-bottom">© 2026 DormNest Student Housing Ltd. · Made with care in Dhaka, Bangladesh · Rent, meals and deposit always shown upfront — no hidden charges.</div></footer>
+<script src="app.js"></script></body></html>
